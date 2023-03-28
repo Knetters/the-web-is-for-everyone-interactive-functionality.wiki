@@ -3,6 +3,8 @@ Aan het begin van het project werd er duidelijk gemaakt dat we deze sprint infor
 
 Ik wilde een onderscheid maken tussen mannen en vrouwen omdat de teams gemixt waren.
 
+Een paar dagen later was er nog steeds geen API gemaakt voor de user story die ik gekozen had. Ik heb een [issue](https://github.com/fdnd-agency/ultitv/issues/19)gemaakt voor dit probleem.
+
 ![image](https://user-images.githubusercontent.com/60781257/226560557-9388cac3-be4d-4446-ba59-0198fa9999ed.png)
 
 ![image](https://user-images.githubusercontent.com/60781257/226560367-4ba7d9ea-a755-4e6e-8e90-b5cd163169ef.png)

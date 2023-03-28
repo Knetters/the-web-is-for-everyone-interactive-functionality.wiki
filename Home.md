@@ -1,4 +1,5 @@
-https://github.com/fdnd-agency/ultitv/issues/5
+## Analyse
+Aan het begin van het project werd er duidelijk gemaakt dat we deze sprint informatie naar de API gingen posten. Van de drie user stories heb ik er een uitgekozen om uit te werken. Ik heb [deze user story](https://github.com/fdnd-agency/ultitv/issues/5) gekozen.
 
 ![image](https://user-images.githubusercontent.com/60781257/226560557-9388cac3-be4d-4446-ba59-0198fa9999ed.png)
 

@@ -11,6 +11,12 @@ Een paar dagen later was er nog steeds geen API gemaakt voor de user story die i
 
 ![image](https://user-images.githubusercontent.com/60781257/226560469-6d32383f-beed-4033-824f-a3380adc819f.png)
 
+### Code en design met Ultimate.TV.
+
+<img width="727" alt="image" src="https://user-images.githubusercontent.com/60781257/229440083-c2a72ef3-24a8-4698-af94-4ccb63ef6ff5.png">
+
+<img width="703" alt="Screenshot 2023-04-03 at 09 27 20" src="https://user-images.githubusercontent.com/60781257/229440520-83b0a1b0-5c22-4d76-b1b2-eae7e2ba9e4b.png">
+
 ## Integreren
 Ik heb een oplossing gezocht voor het probleem wat ik met cyclic heb. Als je meer dan drie websites wil hosten moet je geld betalen en ik zit aan mijn limiet. Op het internet heb ik een alternatief gevonden. Het is een gratis optie en hij is heel traag. Soms wordt de CSS niet eens ingeladen. Ik heb dit op discord gedeeld met mijn medestudenten.
 

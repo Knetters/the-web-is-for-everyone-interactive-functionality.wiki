@@ -17,6 +17,11 @@ Een paar dagen later was er nog steeds geen API gemaakt voor de user story die i
 
 <img width="703" alt="Screenshot 2023-04-03 at 09 27 20" src="https://user-images.githubusercontent.com/60781257/229440520-83b0a1b0-5c22-4d76-b1b2-eae7e2ba9e4b.png">
 
+## Ontwerpen
+
+![image](https://user-images.githubusercontent.com/60781257/229759308-83f7e138-5c39-4968-9d49-435bfea69fb6.png)
+
+
 ## Integreren
 Ik heb een oplossing gezocht voor het probleem wat ik met cyclic heb. Als je meer dan drie websites wil hosten moet je geld betalen en ik zit aan mijn limiet. Op het internet heb ik een alternatief gevonden. Het is een gratis optie en hij is heel traag. Soms wordt de CSS niet eens ingeladen. Ik heb dit op discord gedeeld met mijn medestudenten.
 

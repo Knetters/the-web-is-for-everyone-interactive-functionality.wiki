@@ -19,6 +19,8 @@ Ik heb het dashboard ook een darkmode gegeven en de kleuren van de website aange
 
 ![image](https://user-images.githubusercontent.com/60781257/229836117-b8c6606a-d7a8-4eb5-a249-b10f3428c4b8.png)
 
+## Bouwen
+Ik heb een nieuwe view gemaakt voor het team en de teamInfo.
 
 ## Integreren
 Ik heb een oplossing gezocht voor het probleem wat ik met cyclic heb. Als je meer dan drie websites wil hosten moet je geld betalen en ik zit aan mijn limiet. Op het internet heb ik een alternatief gevonden. Het is een gratis optie en hij is heel traag. Soms wordt de CSS niet eens ingeladen. Ik heb dit op discord gedeeld met mijn medestudenten.

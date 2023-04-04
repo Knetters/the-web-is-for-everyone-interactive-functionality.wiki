@@ -22,7 +22,7 @@ Ik heb het dashboard ook een darkmode gegeven en de kleuren van de website aange
 ## Bouwen
 Ik heb een nieuwe view gemaakt voor het team en de teamInfo. In de teamInfo heb ik een formulier gemaakt die de informatie van een speler opslaat in de API. Zo ziet het formulier er uit:
 
-```EJS
+```JS
 <form action="/teamInfo" method="POST" name="newPlayer" class="player-form">
   <div class="inner-form">
     <label for="name">Name</label>

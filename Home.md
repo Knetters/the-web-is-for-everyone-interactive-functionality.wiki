@@ -12,7 +12,6 @@ Een paar dagen later was er nog steeds geen API gemaakt voor de user story die i
 <img width="703" alt="Screenshot 2023-04-03 at 09 27 20" src="https://user-images.githubusercontent.com/60781257/229440520-83b0a1b0-5c22-4d76-b1b2-eae7e2ba9e4b.png">
 
 ## Ontwerpen
-
 Ik wilde graag een view maken voor de speler in een scherm. Ik heb de stijl van mijn dashboard redelijk kunnen copieren op deze pagina. Het was wel nodig om een nieuwe speler kaart te maken voor een langere container. Dit heb ik zo getekend:
 ![image](https://user-images.githubusercontent.com/60781257/229759308-83f7e138-5c39-4968-9d49-435bfea69fb6.png)
 

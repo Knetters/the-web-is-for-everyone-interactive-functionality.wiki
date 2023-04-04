@@ -89,6 +89,7 @@ app.post('/teamInfo', async function (request, response) {
   response.redirect("/teamInfo/?Posted=true")
 });
 ```
+Dit ging niet in één keer goed. Ik heb samen met Milan en Tim veel zittem prutsen om het werken te krijgen. Elke keer als we een error opgelost hadden kwamen er twee nieuwe voor in de plaats. Uiteindelijk is het gelukt maar kunnen er nog geen vragen gepost worden. Dit is iets waar wij niets aan kunnen doen omdat er simpelweg geen endpoint voor gemaakt is in de API.
 
 ## Integreren
 Ik heb een oplossing gezocht voor het probleem wat ik met cyclic heb. Als je meer dan drie websites wil hosten moet je geld betalen en ik zit aan mijn limiet. Op het internet heb ik een alternatief gevonden. Het is een gratis optie en hij is heel traag. Soms wordt de CSS niet eens ingeladen. Ik heb dit op discord gedeeld met mijn medestudenten.

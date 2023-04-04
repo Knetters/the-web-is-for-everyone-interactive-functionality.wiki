@@ -19,8 +19,10 @@ Een paar dagen later was er nog steeds geen API gemaakt voor de user story die i
 
 ## Ontwerpen
 
+Ik wilde graag een view maken voor de speler in een scherm. Ik heb de stijl van mijn dashboard redelijk kunnen copieren op deze pagina. Het was wel nodig om een nieuwe speler kaart te maken voor een langere container. Dit heb ik zo getekend:
 ![image](https://user-images.githubusercontent.com/60781257/229759308-83f7e138-5c39-4968-9d49-435bfea69fb6.png)
 
+Ik heb het dashboard ook een darkmode gegeven en de kleuren van de website aangepast. Ik vind het nu een stuk mooier oogen. Op de view van de teams heb ik wat meer met de nieuwe kleuren gespeeld als headers voor mijn tabellen. In de toekomst wil ik graag ook mijn dashboard aanpassen met header kleuren net als ik hier gedaan heb.
 
 ## Integreren
 Ik heb een oplossing gezocht voor het probleem wat ik met cyclic heb. Als je meer dan drie websites wil hosten moet je geld betalen en ik zit aan mijn limiet. Op het internet heb ik een alternatief gevonden. Het is een gratis optie en hij is heel traag. Soms wordt de CSS niet eens ingeladen. Ik heb dit op discord gedeeld met mijn medestudenten.

@@ -96,3 +96,6 @@ Ik heb een oplossing gezocht voor het probleem wat ik met cyclic heb. Als je mee
 
 <img width="924" alt="Screenshot 2023-03-31 at 10 18 02" src="https://user-images.githubusercontent.com/60781257/229077522-fdee7fc6-b606-4a1e-99f2-61931329ef85.png">
 
+## Testen
+Ik heb een hele hoop getest. Alle speler data die verstuurd moest worden in het formulier is testen. Ik heb met errors gezeten tijdens het posten maar er kwamen wel steeds nieuwe dingen bij. Het hielp dat ik niet de enige was met errors en is het dus wel goed gekomen.
+

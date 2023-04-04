@@ -51,7 +51,7 @@ Ik heb een nieuwe view gemaakt voor het team en de teamInfo. In de teamInfo heb 
     <input type="submit" value="Submit" />
   </div>
 </form>
-```
+```EJS
 
 ## Integreren
 Ik heb een oplossing gezocht voor het probleem wat ik met cyclic heb. Als je meer dan drie websites wil hosten moet je geld betalen en ik zit aan mijn limiet. Op het internet heb ik een alternatief gevonden. Het is een gratis optie en hij is heel traag. Soms wordt de CSS niet eens ingeladen. Ik heb dit op discord gedeeld met mijn medestudenten.

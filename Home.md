@@ -91,11 +91,10 @@ app.post('/teamInfo', async function (request, response) {
 ```
 Dit ging niet in één keer goed. Ik heb samen met Milan en Tim veel zittem prutsen om het werken te krijgen. Elke keer als we een error opgelost hadden kwamen er twee nieuwe voor in de plaats. Uiteindelijk is het gelukt maar kunnen er nog geen vragen gepost worden. Dit is iets waar wij niets aan kunnen doen omdat er simpelweg geen endpoint voor gemaakt is in de API.
 
+## Testen
+Ik heb een hele hoop getest. Alle speler data die verstuurd moest worden in het formulier is testen. Ik heb met errors gezeten tijdens het posten maar er kwamen wel steeds nieuwe dingen bij. Het hielp dat ik niet de enige was met errors en is het dus wel goed gekomen.
+
 ## Integreren
 Ik heb een oplossing gezocht voor het probleem wat ik met cyclic heb. Als je meer dan drie websites wil hosten moet je geld betalen en ik zit aan mijn limiet. Op het internet heb ik een alternatief gevonden. Het is een gratis optie en hij is heel traag. Soms wordt de CSS niet eens ingeladen. Ik heb dit op discord gedeeld met mijn medestudenten.
 
 <img width="924" alt="Screenshot 2023-03-31 at 10 18 02" src="https://user-images.githubusercontent.com/60781257/229077522-fdee7fc6-b606-4a1e-99f2-61931329ef85.png">
-
-## Testen
-Ik heb een hele hoop getest. Alle speler data die verstuurd moest worden in het formulier is testen. Ik heb met errors gezeten tijdens het posten maar er kwamen wel steeds nieuwe dingen bij. Het hielp dat ik niet de enige was met errors en is het dus wel goed gekomen.
-

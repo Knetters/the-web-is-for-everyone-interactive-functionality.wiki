@@ -52,6 +52,43 @@ Ik heb een nieuwe view gemaakt voor het team en de teamInfo. In de teamInfo heb 
   </div>
 </form>
 ```
+Ik heb een post route gemaakt die de date verwerkt en naar de server verstuurd. Dan wordt de gebruiker weer naar de teamInfo view gestuurd.
+```JS
+app.post('/teamInfo', async function (request, response) {
+  // Extract the form data from the request body
+  const { name, gender, jerseyNumber, team, question, content } = request.body;
+  
+  // Construct the request body in the desired format
+  const requestBody = {
+    "name": name,
+    "gender": gender,
+    "jerseyNumber": jerseyNumber,
+    "team": team,
+    "answers": [
+      {
+        "content": content,
+        "questionId": question
+      }
+    ]
+  };
+  
+  // Make a POST request to the API endpoint
+  const postResponse = await fetch(postUrl, {
+    method: 'POST',
+    headers: {
+      'Content-Type': 'application/json'
+    },
+    body: JSON.stringify(requestBody)
+  });
+
+  // Fetch the data again
+  const [data1, data2, data3, data4, data5] = await Promise.all(urls.map(fetchJson));
+  const data = {data1, data2, data3, data4, data5};
+  
+  // Render the teamInfo view with the new data
+  response.redirect("/teamInfo/?Posted=true")
+});
+```
 
 ## Integreren
 Ik heb een oplossing gezocht voor het probleem wat ik met cyclic heb. Als je meer dan drie websites wil hosten moet je geld betalen en ik zit aan mijn limiet. Op het internet heb ik een alternatief gevonden. Het is een gratis optie en hij is heel traag. Soms wordt de CSS niet eens ingeladen. Ik heb dit op discord gedeeld met mijn medestudenten.

@@ -5,12 +5,6 @@ Ik wilde een onderscheid maken tussen mannen en vrouwen omdat de teams gemixt wa
 
 Een paar dagen later was er nog steeds geen API gemaakt voor de user story die ik gekozen had. Ik heb een [issue](https://github.com/fdnd-agency/ultitv/issues/19)gemaakt voor dit probleem.
 
-![image](https://user-images.githubusercontent.com/60781257/226560557-9388cac3-be4d-4446-ba59-0198fa9999ed.png)
-
-![image](https://user-images.githubusercontent.com/60781257/226560367-4ba7d9ea-a755-4e6e-8e90-b5cd163169ef.png)
-
-![image](https://user-images.githubusercontent.com/60781257/226560469-6d32383f-beed-4033-824f-a3380adc819f.png)
-
 ### Code en design met Ultimate.TV.
 
 <img width="727" alt="image" src="https://user-images.githubusercontent.com/60781257/229440083-c2a72ef3-24a8-4698-af94-4ccb63ef6ff5.png">

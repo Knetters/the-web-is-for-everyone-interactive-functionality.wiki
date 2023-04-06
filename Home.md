@@ -19,6 +19,8 @@ Ik heb het dashboard ook een darkmode gegeven en de kleuren van de website aange
 
 ![image](https://user-images.githubusercontent.com/60781257/229836117-b8c6606a-d7a8-4eb5-a249-b10f3428c4b8.png)
 
+Ik heb ook schetsen gemaakt van de control flow en de sitemap van mijn website. https://github.com/Knetters/the-web-is-for-everyone-control-flow/wiki
+
 ## Bouwen
 Ik heb een nieuwe view gemaakt voor het team en de teamInfo. In de teamInfo heb ik een formulier gemaakt die de informatie van een speler opslaat in de API. Zo ziet het formulier er uit:
 
